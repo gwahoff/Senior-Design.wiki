@@ -1,4 +1,4 @@
-C++ Fan Code
+Fan Code
 
 
 ``` cpp
